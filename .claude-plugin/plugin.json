@@ -1,0 +1,7 @@
+{
+  "name": "atlassian-cli",
+  "description": "Skill for using the official Atlassian CLI (acli) to interact with Jira from the terminal — create, view, update, transition, and search issues, run JQL queries, manage sprints and boards",
+  "author": {
+    "name": "Håkon Herrevold"
+  }
+}
